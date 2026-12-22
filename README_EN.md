@@ -1,5 +1,7 @@
 # ZSnappy 
 
+> **Development philosophy: human-centered, AI-assisted.** All of Lao Zhang's projects follow this principle: without AI, people can still competently take over and continue the existing development. For example, you can take a repository's code and carry on development completely independently of AI, relying on the source code, documentation and standard engineering workflows; AI is a force that accelerates development, not a barrier to taking over a project.
+
 Recently, I was working on remote desktops, and my hands were sent to the community. Because desktop synchronization uses ffmpeg+mjpeg in the coding phase, a lot of people roast about it 
 So, I did a simple image differencing algorithm. ZSnappy is the compression support part of this differencing 
 
@@ -58,10 +60,12 @@ Classified by source files:
 
 ## Hypothetical AI Regeneration Cost Estimate
 
-> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and an average of 1.5 failed attempts (1 success + 1.5 failed retries = 2.5 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
+> Note: This repository was not necessarily written entirely by AI; much of the code may be human-written. The figures below are only a hypothetical budget for regenerating the entire codebase with AI from scratch, not actual expenses. Based on December 2026 API list prices (1 USD ≈ 7.1 CNY), assuming daytime work (no DeepSeek off-peak discount) and, based on statistical estimates, an average of 3 or more failed attempts per project; here we conservatively assume 3 failures (1 success + 3 failed retries = 4 attempts in total), with 5x source tokens for input and 2x for output per attempt, excluding caching and Batch discounts.
+>
+> No project is conjured out of thin air: every project is built through repeated failures, setbacks, and retries, which is the normal way an AI agent develops software. Before agents and the AI era became mainstream, the author also frequently overturned his own designs and architectures; each overturn was a step forward, and each overturn meant starting over from scratch. Traces of this evolution can be seen in projects such as ZServer4D and in the path from ZNet to ZNetV2.
 
 - Source size: about 1,422 tokens (estimated at 3.34 characters/token)
-- Estimated token consumption: about 17,775 input tokens, about 7,110 output tokens
-- DeepSeek (deepseek-v4-pro daytime): about ¥0.35 ($0.05)
-- Claude (Claude Sonnet 5.5/5.6): about ¥0.76 ($0.11)
-- GPT (GPT-6.2 Sol): about ¥0.76 ($0.11)
+- Estimated token consumption: about 28,440 input tokens, about 11,376 output tokens
+- DeepSeek (deepseek-v4-pro daytime): about ¥0.56 ($0.08)
+- Claude (Claude Sonnet 5.5/5.6): about ¥1.21 ($0.17)
+- GPT (GPT-6.2 Sol): about ¥1.21 ($0.17)
