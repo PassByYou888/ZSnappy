@@ -37,3 +37,19 @@ find / -name libsnappy.so
   
 by.qq600585 
 2024-4
+
+---
+
+## Technology Systems
+
+Classified by source files:
+
+- Core Library (S01)
+
+## Code Statistics
+
+- Code lines (non-empty, non-comment): 62
+- Physical lines: 98
+- Code files: 1
+- Language breakdown: Pascal 62 (100.0%)
+- Counting rules: code lines are non-empty, non-comment lines; binaries and form/project descriptor files are excluded.
