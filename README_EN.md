@@ -42,11 +42,19 @@ by.qq600585
 
 ---
 
+## Dependencies
+
+- This repository is a standalone project and declares no mandatory dependency on other repositories in the family; toolchains, third-party components, models and other build/runtime requirements are described in the corresponding sections above.
+
+---
+
 ## Technology Systems
 
 Classified by source files:
 
 - Core Library (S01)
+
+---
 
 ## Code Statistics
 
@@ -69,3 +77,9 @@ Classified by source files:
 - DeepSeek (deepseek-v4-pro daytime): about ¥0.56 ($0.08)
 - Claude (Claude Sonnet 5.5/5.6): about ¥1.21 ($0.17)
 - GPT (GPT-6.2 Sol): about ¥1.21 ($0.17)
+
+---
+
+## About the author
+
+**Lao Zhang (QQ: 600585)** — independent developer (PassByYou888), maintaining the Z-family open-source projects. Projects and feedback: <https://github.com/PassByYou888>.
